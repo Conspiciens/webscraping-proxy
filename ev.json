@@ -1,302 +1,302 @@
 {
-"/car/2145/Porsche-Taycan-Turbo-GT-Weissach": {
-    "link": "/car/2145/Porsche-Taycan-Turbo-GT-Weissach",
-    "vehicle": "Porsche-Taycan-Turbo-GT-Weissach",
+"/car/1763/Mercedes-Benz-EQE-SUV-AMG-43-4MATIC": {
+    "link": "/car/1763/Mercedes-Benz-EQE-SUV-AMG-43-4MATIC",
+    "vehicle": "Mercedes-Benz-EQE-SUV-AMG-43-4MATIC",
     "battery_type": "Lithium-ion",
-    "battery_size": "105.0 kWh",
-    "combined_mileage_km": "405 km",
+    "battery_size": "100.0 kWh",
+    "combined_mileage_km": "360 km",
     "port": "CCS",
-    "acceleration_0_60": "2.2 sec",
-    "discontinued": false
-},
-"/car/3431/XPENG-P7plus-RWD-Standard-Range": {
-    "link": "/car/3431/XPENG-P7plus-RWD-Standard-Range",
-    "vehicle": "XPENG-P7plus-RWD-Standard-Range",
-    "battery_type": "Lithium-ion",
-    "battery_size": "61.7 kWh",
-    "combined_mileage_km": "310 km",
-    "port": "CCS",
-    "acceleration_0_60": "6.9 sec",
-    "discontinued": false
-},
-"/car/1356/Audi-e-tron-Sportback-55-quattro": {
-    "link": "/car/1356/Audi-e-tron-Sportback-55-quattro",
-    "vehicle": "Audi-e-tron-Sportback-55-quattro",
-    "battery_type": "Lithium-ion",
-    "battery_size": "95.0 kWh",
-    "combined_mileage_km": "325 km",
-    "port": "41 km/h",
-    "acceleration_0_60": "5.7 sec",
+    "acceleration_0_60": "4.3 sec",
     "discontinued": true
 },
-"/car/2069/Renault-Scenic-E-Tech-EV87-220hp": {
-    "link": "/car/2069/Renault-Scenic-E-Tech-EV87-220hp",
-    "vehicle": "Renault-Scenic-E-Tech-EV87-220hp",
+"/car/3064/Skywell-BE11-Standard-Range": {
+    "link": "/car/3064/Skywell-BE11-Standard-Range",
+    "vehicle": "Skywell-BE11-Standard-Range",
     "battery_type": "Lithium-ion",
-    "battery_size": "92.0 kWh",
-    "combined_mileage_km": "405 km",
+    "battery_size": "72.0 kWh",
+    "combined_mileage_km": "280 km",
     "port": "CCS",
-    "acceleration_0_60": "7.9 sec",
+    "acceleration_0_60": "9.6 sec",
     "discontinued": true
 },
-"/car/3655/Peugeot-e-208-GTi": {
-    "link": "/car/3655/Peugeot-e-208-GTi",
-    "vehicle": "Peugeot-e-208-GTi",
+"/car/1802/Renault-Kangoo-E-Tech-Electric": {
+    "link": "/car/1802/Renault-Kangoo-E-Tech-Electric",
+    "vehicle": "Renault-Kangoo-E-Tech-Electric",
     "battery_type": "Lithium-ion",
-    "battery_size": "54.0 kWh",
-    "combined_mileage_km": "260 km",
-    "port": "CCS",
-    "acceleration_0_60": "5.5 sec",
-    "discontinued": false
-},
-"/car/1812/Jaguar-I-Pace-EV400": {
-    "link": "/car/1812/Jaguar-I-Pace-EV400",
-    "vehicle": "Jaguar-I-Pace-EV400",
-    "battery_type": "Lithium-ion",
-    "battery_size": "90.0 kWh",
-    "combined_mileage_km": "325 km",
-    "port": "CCS",
-    "acceleration_0_60": "4.8 sec",
-    "discontinued": true
-},
-"/car/1136/BMW-iX3": {
-    "link": "/car/1136/BMW-iX3",
-    "vehicle": "BMW-iX3",
-    "battery_type": "Lithium-ion",
-    "battery_size": "80.0 kWh",
-    "combined_mileage_km": "325 km",
-    "port": "CCS",
-    "acceleration_0_60": "6.8 sec",
-    "discontinued": true
-},
-"/car/1786/NIO-ET5-Standard-Range": {
-    "link": "/car/1786/NIO-ET5-Standard-Range",
-    "vehicle": "NIO-ET5-Standard-Range",
-    "battery_type": "Lithium-ion",
-    "battery_size": "75.0 kWh",
-    "combined_mileage_km": "345 km",
-    "port": "CCS",
-    "acceleration_0_60": "4.0 sec",
-    "discontinued": false
-},
-"/car/1626/Porsche-Taycan-Turbo-S-Sport-Turismo": {
-    "link": "/car/1626/Porsche-Taycan-Turbo-S-Sport-Turismo",
-    "vehicle": "Porsche-Taycan-Turbo-S-Sport-Turismo",
-    "battery_type": "Lithium-ion",
-    "battery_size": "93.4 kWh",
-    "combined_mileage_km": "335 km",
-    "port": "44 km/h",
-    "acceleration_0_60": "2.8 sec",
-    "discontinued": true
-},
-"/car/2015/Audi-Q4-e-tron-55-quattro": {
-    "link": "/car/2015/Audi-Q4-e-tron-55-quattro",
-    "vehicle": "Audi-Q4-e-tron-55-quattro",
-    "battery_type": "Lithium-ion",
-    "battery_size": "82.0 kWh",
-    "combined_mileage_km": "335 km",
-    "port": "CCS",
-    "acceleration_0_60": "5.4 sec",
-    "discontinued": true
-},
-"/car/1306/Volkswagen-ID3-Pro-Performance": {
-    "link": "/car/1306/Volkswagen-ID3-Pro-Performance",
-    "vehicle": "Volkswagen-ID3-Pro-Performance",
-    "battery_type": "Lithium-ion",
-    "battery_size": "62.0 kWh",
-    "combined_mileage_km": "295 km",
-    "port": "CCS",
-    "acceleration_0_60": "7.3 sec",
-    "discontinued": true
-},
-"/car/1950/Volvo-EX90-Single-Motor": {
-    "link": "/car/1950/Volvo-EX90-Single-Motor",
-    "vehicle": "Volvo-EX90-Single-Motor",
-    "battery_type": "Lithium-ion",
-    "battery_size": "104.0 kWh",
-    "combined_mileage_km": "410 km",
-    "port": "CCS",
-    "acceleration_0_60": "8.4 sec",
-    "discontinued": true
-},
-"/car/1840/Volkswagen-ID7-Pro-S": {
-    "link": "/car/1840/Volkswagen-ID7-Pro-S",
-    "vehicle": "Volkswagen-ID7-Pro-S",
-    "battery_type": "Lithium-ion",
-    "battery_size": "91.0 kWh",
-    "combined_mileage_km": "440 km",
-    "port": "CCS",
-    "acceleration_0_60": "6.6 sec",
-    "discontinued": true
-},
-"/car/3665/Leapmotor-B03X-398-kWh": {
-    "link": "/car/3665/Leapmotor-B03X-398-kWh",
-    "vehicle": "Leapmotor-B03X-398-kWh",
-    "battery_type": "Lithium-ion",
-    "battery_size": "39.8 kWh",
-    "combined_mileage_km": "195 km",
-    "port": "CCS",
-    "acceleration_0_60": "8.6 sec",
-    "discontinued": false
-},
-"/car/1409/Mini-Cooper-SE": {
-    "link": "/car/1409/Mini-Cooper-SE",
-    "vehicle": "Mini-Cooper-SE",
-    "battery_type": "Lithium-ion",
-    "battery_size": "32.6 kWh",
-    "combined_mileage_km": "150 km",
-    "port": "CCS",
-    "acceleration_0_60": "7.3 sec",
-    "discontinued": true
-},
-"/car/3421/Ford-e-Tourneo-Custom-L1-160-kW-AWD": {
-    "link": "/car/3421/Ford-e-Tourneo-Custom-L1-160-kW-AWD",
-    "vehicle": "Ford-e-Tourneo-Custom-L1-160-kW-AWD",
-    "battery_type": "Lithium-ion",
-    "battery_size": "82.5 kWh",
-    "combined_mileage_km": "225 km",
-    "port": "CCS",
-    "acceleration_0_60": "9.0 sec",
-    "discontinued": false
-},
-"/car/1748/Smart-1-Brabus": {
-    "link": "/car/1748/Smart-1-Brabus",
-    "vehicle": "Smart-1-Brabus",
-    "battery_type": "Lithium-ion",
-    "battery_size": "66.0 kWh",
-    "combined_mileage_km": "275 km",
-    "port": "CCS",
-    "acceleration_0_60": "3.9 sec",
-    "discontinued": false
-},
-"/car/3855/Renault-4-E-Tech-37kWh-110hp": {
-    "link": "/car/3855/Renault-4-E-Tech-37kWh-110hp",
-    "vehicle": "Renault-4-E-Tech-37kWh-110hp",
-    "battery_type": "Lithium-ion",
-    "battery_size": "37.5 kWh",
+    "battery_size": "48.0 kWh",
     "combined_mileage_km": "190 km",
     "port": "CCS",
-    "acceleration_0_60": "10.2 sec",
-    "discontinued": true
+    "acceleration_0_60": "12.6 sec",
+    "discontinued": false
 },
-"/car/1816/Jeep-Avenger-Electric": {
-    "link": "/car/1816/Jeep-Avenger-Electric",
-    "vehicle": "Jeep-Avenger-Electric",
+"/car/3276/XPENG-G6-AWD-Performance": {
+    "link": "/car/3276/XPENG-G6-AWD-Performance",
+    "vehicle": "XPENG-G6-AWD-Performance",
     "battery_type": "Lithium-ion",
-    "battery_size": "54.0 kWh",
-    "combined_mileage_km": "260 km",
+    "battery_size": "80.8 kWh",
+    "combined_mileage_km": "370 km",
     "port": "CCS",
-    "acceleration_0_60": "9.0 sec",
+    "acceleration_0_60": "4.1 sec",
+    "discontinued": false
+},
+"/car/3397/Mercedes-Benz-CLA-Shooting-Brake-350-4MATIC": {
+    "link": "/car/3397/Mercedes-Benz-CLA-Shooting-Brake-350-4MATIC",
+    "vehicle": "Mercedes-Benz-CLA-Shooting-Brake-350-4MATIC",
+    "battery_type": "Lithium-ion",
+    "battery_size": "90.0 kWh",
+    "combined_mileage_km": "475 km",
+    "port": "CCS",
+    "acceleration_0_60": "5.0 sec",
+    "discontinued": false
+},
+"/car/3199/Zeekr-X-Privilege-AWD": {
+    "link": "/car/3199/Zeekr-X-Privilege-AWD",
+    "vehicle": "Zeekr-X-Privilege-AWD",
+    "battery_type": "Lithium-ion",
+    "battery_size": "69.0 kWh",
+    "combined_mileage_km": "295 km",
+    "port": "CCS",
+    "acceleration_0_60": "3.8 sec",
     "discontinued": true
 },
-"/car/3201/Opel-Grandland-Electric-73-kWh-AWD": {
-    "link": "/car/3201/Opel-Grandland-Electric-73-kWh-AWD",
-    "vehicle": "Opel-Grandland-Electric-73-kWh-AWD",
+"/car/3661/Jeep-Compass-Electric-Long-Range": {
+    "link": "/car/3661/Jeep-Compass-Electric-Long-Range",
+    "vehicle": "Jeep-Compass-Electric-Long-Range",
+    "battery_type": "Lithium-ion",
+    "battery_size": "102.0 kWh",
+    "combined_mileage_km": "405 km",
+    "port": "CCS",
+    "acceleration_0_60": "8.3 sec",
+    "discontinued": false
+},
+"/car/1134/Smart-EQ-forfour": {
+    "link": "/car/1134/Smart-EQ-forfour",
+    "vehicle": "Smart-EQ-forfour",
+    "battery_type": "Lithium-ion",
+    "battery_size": "17.6 kWh",
+    "combined_mileage_km": "80 km",
+    "port": "-",
+    "acceleration_0_60": "12.7 sec",
+    "discontinued": true
+},
+"/car/2150/Peugeot-e-5008-73-kWh-Dual-Motor": {
+    "link": "/car/2150/Peugeot-e-5008-73-kWh-Dual-Motor",
+    "vehicle": "Peugeot-e-5008-73-kWh-Dual-Motor",
     "battery_type": "Lithium-ion",
     "battery_size": "80.0 kWh",
     "combined_mileage_km": "305 km",
     "port": "CCS",
-    "acceleration_0_60": "6.1 sec",
+    "acceleration_0_60": "6.5 sec",
     "discontinued": false
 },
-"/car/2046/Mercedes-Benz-EQE-SUV-350plus": {
-    "link": "/car/2046/Mercedes-Benz-EQE-SUV-350plus",
-    "vehicle": "Mercedes-Benz-EQE-SUV-350plus",
+"/car/2051/Opel-Mokka-e-54-kWh": {
+    "link": "/car/2051/Opel-Mokka-e-54-kWh",
+    "vehicle": "Opel-Mokka-e-54-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "54.0 kWh",
+    "combined_mileage_km": "245 km",
+    "port": "CCS",
+    "acceleration_0_60": "9.0 sec",
+    "discontinued": true
+},
+"/car/1820/Polestar-2-Long-Range-Performance": {
+    "link": "/car/1820/Polestar-2-Long-Range-Performance",
+    "vehicle": "Polestar-2-Long-Range-Performance",
+    "battery_type": "Lithium-ion",
+    "battery_size": "82.0 kWh",
+    "combined_mileage_km": "380 km",
+    "port": "CCS",
+    "acceleration_0_60": "4.2 sec",
+    "discontinued": true
+},
+"/car/1122/Kia-Soul-EV": {
+    "link": "/car/1122/Kia-Soul-EV",
+    "vehicle": "Kia-Soul-EV",
+    "battery_type": "Lithium-ion",
+    "battery_size": "33.0 kWh",
+    "combined_mileage_km": "145 km",
+    "port": "CHAdeMO",
+    "acceleration_0_60": "11.2 sec",
+    "discontinued": true
+},
+"/car/3721/Maserati-Grecale-Folgore": {
+    "link": "/car/3721/Maserati-Grecale-Folgore",
+    "vehicle": "Maserati-Grecale-Folgore",
     "battery_type": "Lithium-ion",
     "battery_size": "105.0 kWh",
-    "combined_mileage_km": "405 km",
+    "combined_mileage_km": "385 km",
+    "port": "CCS",
+    "acceleration_0_60": "4.1 sec",
+    "discontinued": false
+},
+"/car/3220/Opel-Corsa-Electric-50-kWh": {
+    "link": "/car/3220/Opel-Corsa-Electric-50-kWh",
+    "vehicle": "Opel-Corsa-Electric-50-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "50.0 kWh",
+    "combined_mileage_km": "240 km",
+    "port": "CCS",
+    "acceleration_0_60": "8.7 sec",
+    "discontinued": false
+},
+"/car/1198/Tesla-Model-X-Long-Range": {
+    "link": "/car/1198/Tesla-Model-X-Long-Range",
+    "vehicle": "Tesla-Model-X-Long-Range",
+    "battery_type": "Lithium-ion",
+    "battery_size": "100.0 kWh",
+    "combined_mileage_km": "375 km",
+    "port": "Supercharger",
+    "acceleration_0_60": "4.6 sec",
+    "discontinued": true
+},
+"/car/1347/Opel-Zafira-e-Life-L-50-kWh": {
+    "link": "/car/1347/Opel-Zafira-e-Life-L-50-kWh",
+    "vehicle": "Opel-Zafira-e-Life-L-50-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "50.0 kWh",
+    "combined_mileage_km": "155 km",
+    "port": "CCS",
+    "acceleration_0_60": "12.1 sec",
+    "discontinued": true
+},
+"/car/1281/Skoda-Enyaq-iV-80x": {
+    "link": "/car/1281/Skoda-Enyaq-iV-80x",
+    "vehicle": "Skoda-Enyaq-iV-80x",
+    "battery_type": "Lithium-ion",
+    "battery_size": "82.0 kWh",
+    "combined_mileage_km": "360 km",
     "port": "CCS",
     "acceleration_0_60": "6.9 sec",
     "discontinued": true
 },
-"/car/3074/Nissan-Ariya-e-4ORCE-87kWh---320-kW-Nismo": {
-    "link": "/car/3074/Nissan-Ariya-e-4ORCE-87kWh---320-kW-Nismo",
-    "vehicle": "Nissan-Ariya-e-4ORCE-87kWh---320-kW-Nismo",
+"/car/3251/Volkswagen-ID4-Pro-4MOTION": {
+    "link": "/car/3251/Volkswagen-ID4-Pro-4MOTION",
+    "vehicle": "Volkswagen-ID4-Pro-4MOTION",
     "battery_type": "Lithium-ion",
-    "battery_size": "91.0 kWh",
-    "combined_mileage_km": "330 km",
+    "battery_size": "82.0 kWh",
+    "combined_mileage_km": "365 km",
     "port": "CCS",
-    "acceleration_0_60": "5.0 sec",
+    "acceleration_0_60": "6.6 sec",
     "discontinued": true
 },
-"/car/2007/Mercedes-Benz-EQE-SUV-300": {
-    "link": "/car/2007/Mercedes-Benz-EQE-SUV-300",
-    "vehicle": "Mercedes-Benz-EQE-SUV-300",
+"/car/1105/BMW-i3s-94-Ah": {
+    "link": "/car/1105/BMW-i3s-94-Ah",
+    "vehicle": "BMW-i3s-94-Ah",
     "battery_type": "Lithium-ion",
-    "battery_size": "98.0 kWh",
-    "combined_mileage_km": "375 km",
+    "battery_size": "33.2 kWh",
+    "combined_mileage_km": "135 km",
     "port": "CCS",
-    "acceleration_0_60": "7.6 sec",
+    "acceleration_0_60": "6.9 sec",
     "discontinued": true
 },
-"/car/1351/Peugeot-e-Traveller-Standard-50-kWh": {
-    "link": "/car/1351/Peugeot-e-Traveller-Standard-50-kWh",
-    "vehicle": "Peugeot-e-Traveller-Standard-50-kWh",
+"/car/3293/Lexus-RZ-350e": {
+    "link": "/car/3293/Lexus-RZ-350e",
+    "vehicle": "Lexus-RZ-350e",
     "battery_type": "Lithium-ion",
-    "battery_size": "50.0 kWh",
-    "combined_mileage_km": "160 km",
-    "port": "CCS",
-    "acceleration_0_60": "13.1 sec",
-    "discontinued": true
-},
-"/car/1986/Mercedes-Benz-EQA-300-4MATIC": {
-    "link": "/car/1986/Mercedes-Benz-EQA-300-4MATIC",
-    "vehicle": "Mercedes-Benz-EQA-300-4MATIC",
-    "battery_type": "Lithium-ion",
-    "battery_size": "69.7 kWh",
-    "combined_mileage_km": "295 km",
-    "port": "CCS",
-    "acceleration_0_60": "7.7 sec",
-    "discontinued": true
-},
-"/car/3514/Abarth-600e-Competizione": {
-    "link": "/car/3514/Abarth-600e-Competizione",
-    "vehicle": "Abarth-600e-Competizione",
-    "battery_type": "Lithium-ion",
-    "battery_size": "54.0 kWh",
-    "combined_mileage_km": "240 km",
-    "port": "CCS",
-    "acceleration_0_60": "5.9 sec",
-    "discontinued": false
-},
-"/car/1791/DS-Automobiles-DS-3-E-Tense": {
-    "link": "/car/1791/DS-Automobiles-DS-3-E-Tense",
-    "vehicle": "DS-Automobiles-DS-3-E-Tense",
-    "battery_type": "Lithium-ion",
-    "battery_size": "54.0 kWh",
-    "combined_mileage_km": "255 km",
-    "port": "CCS",
-    "acceleration_0_60": "9.0 sec",
-    "discontinued": false
-},
-"/car/3493/Lexus-ES-500e-DIRECT-4": {
-    "link": "/car/3493/Lexus-ES-500e-DIRECT-4",
-    "vehicle": "Lexus-ES-500e-DIRECT-4",
-    "battery_type": "Lithium-ion",
-    "battery_size": "74.7 kWh",
-    "combined_mileage_km": "330 km",
-    "port": "CCS",
-    "acceleration_0_60": "5.5 sec",
-    "discontinued": false
-},
-"/car/2154/Volkswagen-ID-Buzz-LWB-Pro": {
-    "link": "/car/2154/Volkswagen-ID-Buzz-LWB-Pro",
-    "vehicle": "Volkswagen-ID-Buzz-LWB-Pro",
-    "battery_type": "Lithium-ion",
-    "battery_size": "91.0 kWh",
+    "battery_size": "77.0 kWh",
     "combined_mileage_km": "335 km",
     "port": "CCS",
-    "acceleration_0_60": "7.9 sec",
+    "acceleration_0_60": "7.5 sec",
+    "discontinued": false
+},
+"/car/3298/Polestar-5-Dual-Motor": {
+    "link": "/car/3298/Polestar-5-Dual-Motor",
+    "vehicle": "Polestar-5-Dual-Motor",
+    "battery_type": "Lithium-ion",
+    "battery_size": "112.0 kWh",
+    "combined_mileage_km": "480 km",
+    "port": "CCS",
+    "acceleration_0_60": "3.9 sec",
+    "discontinued": false
+},
+"/car/3463/Hyundai-Kona-Electric-648-kWh": {
+    "link": "/car/3463/Hyundai-Kona-Electric-648-kWh",
+    "vehicle": "Hyundai-Kona-Electric-648-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "68.0 kWh",
+    "combined_mileage_km": "325 km",
+    "port": "CCS",
+    "acceleration_0_60": "8.1 sec",
+    "discontinued": false
+},
+"/car/2021/Skoda-Enyaq-85x": {
+    "link": "/car/2021/Skoda-Enyaq-85x",
+    "vehicle": "Skoda-Enyaq-85x",
+    "battery_type": "Lithium-ion",
+    "battery_size": "82.0 kWh",
+    "combined_mileage_km": "370 km",
+    "port": "CCS",
+    "acceleration_0_60": "6.6 sec",
     "discontinued": true
 },
-"/car/3737/Volvo-EC40-P8-AWD": {
-    "link": "/car/3737/Volvo-EC40-P8-AWD",
-    "vehicle": "Volvo-EC40-P8-AWD",
+"/car/3127/Renault-4-E-Tech-52kWh-150hp": {
+    "link": "/car/3127/Renault-4-E-Tech-52kWh-150hp",
+    "vehicle": "Renault-4-E-Tech-52kWh-150hp",
+    "battery_type": "Lithium-ion",
+    "battery_size": "55.0 kWh",
+    "combined_mileage_km": "265 km",
+    "port": "CCS",
+    "acceleration_0_60": "8.2 sec",
+    "discontinued": false
+},
+"/car/1422/Hyundai-Kona-Electric-39-kWh": {
+    "link": "/car/1422/Hyundai-Kona-Electric-39-kWh",
+    "vehicle": "Hyundai-Kona-Electric-39-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "42.0 kWh",
+    "combined_mileage_km": "205 km",
+    "port": "CCS",
+    "acceleration_0_60": "9.9 sec",
+    "discontinued": true
+},
+"/car/3687/Mercedes-Benz-GLA-350-4MATIC": {
+    "link": "/car/3687/Mercedes-Benz-GLA-350-4MATIC",
+    "vehicle": "Mercedes-Benz-GLA-350-4MATIC",
+    "battery_type": "Lithium-ion",
+    "battery_size": "90.0 kWh",
+    "combined_mileage_km": "415 km",
+    "port": "CCS",
+    "acceleration_0_60": "5.4 sec",
+    "discontinued": false
+},
+"/car/3809/Volkswagen-e-Caravelle-L1-160-kW-4MOTION-71-kWh": {
+    "link": "/car/3809/Volkswagen-e-Caravelle-L1-160-kW-4MOTION-71-kWh",
+    "vehicle": "Volkswagen-e-Caravelle-L1-160-kW-4MOTION-71-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "82.5 kWh",
+    "combined_mileage_km": "235 km",
+    "port": "CCS",
+    "acceleration_0_60": "8.5 sec",
+    "discontinued": false
+},
+"/car/3728/Audi-A2-e-tron-240-kW---79-kWh": {
+    "link": "/car/3728/Audi-A2-e-tron-240-kW---79-kWh",
+    "vehicle": "Audi-A2-e-tron-240-kW---79-kWh",
+    "battery_type": "Lithium-ion",
+    "battery_size": "84.0 kWh",
+    "combined_mileage_km": "420 km",
+    "port": "CCS",
+    "acceleration_0_60": "5.7 sec",
+    "discontinued": false
+},
+"/car/3138/Hongqi-EH7-111-kWh-Long-Range": {
+    "link": "/car/3138/Hongqi-EH7-111-kWh-Long-Range",
+    "vehicle": "Hongqi-EH7-111-kWh-Long-Range",
+    "battery_type": "Lithium-ion",
+    "battery_size": "111.0 kWh",
+    "combined_mileage_km": "510 km",
+    "port": "CCS",
+    "acceleration_0_60": "5.8 sec",
+    "discontinued": true
+},
+"/car/3738/Volvo-EC40-P8-Performance-AWD": {
+    "link": "/car/3738/Volvo-EC40-P8-Performance-AWD",
+    "vehicle": "Volvo-EC40-P8-Performance-AWD",
     "battery_type": "Lithium-ion",
     "battery_size": "82.0 kWh",
     "combined_mileage_km": "340 km",
     "port": "CCS",
-    "acceleration_0_60": "4.7 sec",
+    "acceleration_0_60": "4.6 sec",
     "discontinued": false
 },
 
